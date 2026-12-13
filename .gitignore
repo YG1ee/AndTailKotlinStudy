@@ -1,0 +1,42 @@
+# Only publish study materials and the repository guide.
+/*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/CURRICULUM.md
+!/PHASES.md
+!/android-cli.md
+!/run.sh
+!/[0-9][0-9]-*/
+
+# Local profile and private notes, including editor backups
+.private/
+me.md*
+.env*
+*.local
+*.bak
+*.sw?
+*~
+.idea/
+.vscode/
+
+# Android, JVM and signing files
+local.properties
+gradle.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.kdbx
+google-services.json
+.gradle/
+.kotlin/
+build/
+out/
+*.jar
+*.class
+*.apk
+*.aab
+*.log
